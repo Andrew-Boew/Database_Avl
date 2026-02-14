@@ -691,7 +691,6 @@ int main() {
         }
         parse_command(line, &root, output);
     }
-
     free_node(root);
     fclose(open);
     fclose(output);
