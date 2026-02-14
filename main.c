@@ -681,7 +681,6 @@ int main() {
     }
 
     Node *root = NULL;
-
     char line[4048];
 
     while (fgets(line, sizeof(line), open)) {
