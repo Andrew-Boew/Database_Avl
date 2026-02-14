@@ -664,8 +664,6 @@ FILE *open_input() {
 }
 
 
-
-
 int main() {
     FILE *open = open_input();
     FILE *output = fopen(OUTPUT_FILE, "w");
